@@ -201,7 +201,7 @@ const thoughts = [
 
 "Your happiness matters to me more than you know.",
 
-"I love the way you care about people.",
+"I love the way you care ",
 
 "I love your efforts.",
 
